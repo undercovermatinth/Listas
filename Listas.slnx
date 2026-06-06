@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Colas/Colas.csproj" />
+  <Project Path="Pilas/Pilas.csproj" />
+</Solution>
